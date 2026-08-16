@@ -1,4 +1,4 @@
-This page lists user configurable settings that affect how ParquetViewer works.
+This page lists user configurable settings that affect how DuckSQL works.
 
 | Setting | Explanation |
 | ------------ | ---------- |
