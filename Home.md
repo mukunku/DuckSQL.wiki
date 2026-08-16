@@ -10,5 +10,5 @@ For information around query syntax please refer to the DuckDB help documentatio
 
 To learn more about DuckSQL and its features, take a look at these other pages in the wiki.
 
-* [User Settings](https://github.com/mukunku/ParquetViewer/wiki/User-Settings)
-* [Privacy Policy](https://github.com/mukunku/ParquetViewer/wiki/Privacy-Policy)
+* [User Settings](https://github.com/mukunku/DuckSQL/wiki/User-Settings)
+* [Privacy Policy](https://github.com/mukunku/DuckSQL/wiki/Privacy-Policy)
